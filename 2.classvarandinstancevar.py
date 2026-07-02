@@ -1,14 +1,20 @@
-class Employee:
-    company="Google"#class variable
-    def __init__(self,name):
+class Student:
+    college="OIST"
+    def __init__(self,name,age):
         self.name=name
-e=Employee("chahak")#instance variable
-print(e.company,e.name)
+        self.age=age
 
-#changing company name
+    def display(self):
+        print("College: ",self.college)
+        print("Name: ",self.name)
+        print("Age: ",self.age)
 
-e.company="Meta" #wrong
-print(e.company)
-
-Employee.company="Meta"
-print(e.company,e.name)
+s1=Student("Chahak",21)
+s1.display()
+s2=Student("Kanak",19)
+s2.display()
+Student.college="IIT Delhi"
+s1.display()
+s2.display()
+s1.college="MANIT"
+s1.display()
